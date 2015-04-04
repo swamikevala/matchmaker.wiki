@@ -1,5 +1,4 @@
-Welcome to the phosphorus wiki!
+This wiki is the home of the Matchmaker documentation
 
-phosphorus is a real-time record matching engine written on the vert.x framework (Java), and using Foundationdb for it's indexing.
 
 
